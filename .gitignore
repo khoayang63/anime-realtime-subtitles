@@ -1,0 +1,40 @@
+# .gitignore
+# Các file bỏ qua không đưa lên Git cho dự án AI Subtitle Realtime
+
+# Môi trường ảo Python
+venv/
+.venv/
+env/
+ENV/
+
+# Cache của Python và PyTorch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Cấu hình IDE và Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Tệp tin tạm và tệp ghi âm sinh ra trong lúc chạy
+*.webm
+*.wav
+*.mp3
+*.pcm
+temp/
+tmp/
+
+# Nhật ký hệ thống và log lỗi
+*.log
+
+# Cấu hình môi trường chứa Token bí mật (Cực kỳ quan trọng)
+.env
+.env.local

@@ -1,0 +1,15 @@
+# requirements.txt
+# =========================================================================
+# LƯU Ý CỰC KỲ QUAN TRỌNG CHO GPU ACCELERATION (NVIDIA CUDA):
+# Để tận dụng sức mạnh dịch thuật siêu tốc (< 50ms) bằng GPU RTX của bạn,
+# bạn NÊN cài đặt PyTorch CUDA bằng tay TRƯỚC KHI cài đặt file requirements này.
+#
+# Lệnh cài đặt PyTorch CUDA 12.1 (khuyên dùng):
+# pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# =========================================================================
+
+fastapi>=0.100.0
+uvicorn>=0.20.0
+numpy>=1.22.0
+transformers>=4.35.0
+accelerate>=0.25.0
